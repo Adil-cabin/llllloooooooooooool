@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#0d9488"/>
+      <stop offset="100%" stop-color="#0f766e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g)"/>
+  <g fill="#ffffff" font-family="Inter, Arial, sans-serif" text-anchor="middle">
+    <text x="600" y="290" font-size="60" font-weight="700">Dr. Mina SATLI</text>
+    <text x="600" y="350" font-size="36" opacity="0.9">Psychiatre & Psychothérapeute - Marrakech</text>
+    <text x="600" y="420" font-size="24" opacity="0.85">www.votre-domaine.com</text>
+  </g>
+</svg>
